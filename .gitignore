@@ -3,6 +3,10 @@ __pycache__/
 *.py[cod]
 *$py.class
 
+# Large model files
+results/models/*.pkl
+results/models/*.npy
+
 # Virtual Environment
 venv/
 .venv/
